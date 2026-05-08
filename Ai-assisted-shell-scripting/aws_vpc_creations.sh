@@ -71,13 +71,3 @@ echo "Subnet created with ID: $SUBNET_ID"
 aws ec2 create-tags --resources $SUBNET_ID --tags Key=Name,Value=$SUBNET_NAME --region $REGION
 echo "VPC and Subnet creation completed successfully."              
 # End of script
-
-# AiOps-Projects
-# description: This repository contains various projects related to Artificial Intelligence Operations (AIOps). AIOps is the application of artificial intelligence (AI) and machine learning (ML) techniques to automate and enhance IT operations. The projects in this repository cover a wide range of topics, including but not limited to:
-# - Anomaly Detection: Projects that focus on identifying unusual patterns or behaviors in IT systems using AI and ML algorithms.
-# - Predictive Analytics: Projects that use AI and ML to predict future events or trends in IT operations, such as predicting system failures or performance issues.
-# - Chatbots: Projects that involve the development of AI-powered chatbots for IT support and operations.
-# - Automation: Projects that leverage AI and ML to automate various IT operational tasks, such as incident management, root cause analysis, and remediation.
-# - Monitoring and Observability: Projects that utilize AI and ML to enhance monitoring and observability of IT systems, including log analysis, performance monitoring, and capacity planning.
-# - AIOps Platforms: Projects that involve the development of AIOps platforms or tools that integrate various AI and ML techniques to provide comprehensive AIOps solutions for IT operations teams.
-# The repository aims to provide practical examples and implementations of AIOps concepts and techniques, as well as to foster collaboration and knowledge sharing among practitioners and enthusiasts in the field of AIOps. Each project includes documentation, code samples, and instructions for setup and usage, making it accessible for both beginners and experienced professionals in the AIOps domain.   
